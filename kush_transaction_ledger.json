@@ -3925,5 +3925,49 @@
     "units": 18.854,
     "sip_series": "SIP (live)",
     "note": "Auto-added by update_sips.py on 2026-11-16. SIP due 2026-11-07, allotted 2026-11-09. Gross 5000, stamp duty 0.25."
+  },
+  {
+    "person": "Kush",
+    "scheme": "ICICI Prudential Multicap Fund - Direct Plan Growth",
+    "type": "SIP",
+    "date": "2026-11-16",
+    "amount": 5999.7,
+    "nav": 936.45,
+    "units": 6.407,
+    "sip_series": "SIP (live)",
+    "note": "Auto-added by update_sips.py on 2026-12-08. SIP due 2026-11-15, allotted 2026-11-16. Gross 6000, stamp duty 0.3."
+  },
+  {
+    "person": "Kush",
+    "scheme": "ICICI Prudential Nifty 50 Index Fund - Direct Plan Growth",
+    "type": "SIP",
+    "date": "2026-12-07",
+    "amount": 4999.75,
+    "nav": 274.4615,
+    "units": 18.217,
+    "sip_series": "SIP (live)",
+    "note": "Auto-added by update_sips.py on 2026-12-08. SIP due 2026-12-07, allotted 2026-12-07. Gross 5000, stamp duty 0.25."
+  },
+  {
+    "person": "Kush",
+    "scheme": "Canara Robeco Flexi Cap Fund - Regular Plan Growth",
+    "type": "SIP",
+    "date": "2026-12-04",
+    "amount": 5999.7,
+    "nav": 363.89,
+    "units": 16.488,
+    "sip_series": "SIP-2 (live)",
+    "note": "Auto-added by update_sips.py on 2026-12-08. SIP due 2026-12-04, allotted 2026-12-04. Gross 6000, stamp duty 0.3."
+  },
+  {
+    "person": "Kush",
+    "scheme": "SBI Contra Fund - Regular Plan Growth",
+    "type": "SIP",
+    "date": "2026-12-04",
+    "amount": 5999.7,
+    "nav": 386.0566,
+    "units": 15.541,
+    "sip_series": "SIP-2 (live)",
+    "note": "Auto-added by update_sips.py on 2026-12-08. SIP due 2026-12-04, allotted 2026-12-04. Gross 6000, stamp duty 0.3."
   }
 ]

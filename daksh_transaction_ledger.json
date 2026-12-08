@@ -4134,5 +4134,49 @@
     "units": 31.274,
     "sip_series": "SIP (live)",
     "note": "Auto-added by update_sips.py on 2026-11-08. SIP due 2026-10-28, allotted 2026-10-28. Gross 5000, stamp duty 0.25."
+  },
+  {
+    "person": "Daksh",
+    "scheme": "Mirae Asset Large Cap Fund - Direct Plan Growth",
+    "type": "SIP",
+    "date": "2026-11-20",
+    "amount": 5999.7,
+    "nav": 136.201,
+    "units": 44.05,
+    "sip_series": "SIP-2 (live)",
+    "note": "Auto-added by update_sips.py on 2026-12-08. SIP due 2026-11-20, allotted 2026-11-20. Gross 6000, stamp duty 0.3."
+  },
+  {
+    "person": "Daksh",
+    "scheme": "UTI Flexi Cap Fund - Direct Plan Growth",
+    "type": "SIP",
+    "date": "2026-11-20",
+    "amount": 5999.7,
+    "nav": 365.9324,
+    "units": 16.396,
+    "sip_series": "SIP (live)",
+    "note": "Auto-added by update_sips.py on 2026-12-08. SIP due 2026-11-20, allotted 2026-11-20. Gross 6000, stamp duty 0.3."
+  },
+  {
+    "person": "Daksh",
+    "scheme": "Kotak Midcap Fund - Growth (Regular Plan)",
+    "type": "SIP",
+    "date": "2026-11-30",
+    "amount": 5999.7,
+    "nav": 142.915,
+    "units": 41.981,
+    "sip_series": "SIP (live)",
+    "note": "Auto-added by update_sips.py on 2026-12-08. SIP due 2026-11-28, allotted 2026-11-30. Gross 6000, stamp duty 0.3."
+  },
+  {
+    "person": "Daksh",
+    "scheme": "UTI Nifty 50 Index Fund - Direct Plan Growth",
+    "type": "SIP",
+    "date": "2026-11-30",
+    "amount": 4999.75,
+    "nav": 184.2353,
+    "units": 27.138,
+    "sip_series": "SIP (live)",
+    "note": "Auto-added by update_sips.py on 2026-12-08. SIP due 2026-11-28, allotted 2026-11-30. Gross 5000, stamp duty 0.25."
   }
 ]

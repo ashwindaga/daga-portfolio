@@ -2473,5 +2473,38 @@
     "units": 60.292,
     "sip_series": "SIP-2 (live)",
     "note": "Auto-added by update_sips.py on 2026-11-08. SIP due 2026-10-28, allotted 2026-10-28. Gross 10000, stamp duty 0.5."
+  },
+  {
+    "person": "Ashwin",
+    "scheme": "PGIM India Flexi Cap Fund - Direct Plan Growth",
+    "type": "SIP",
+    "date": "2026-11-16",
+    "amount": 9999.5,
+    "nav": 45.84,
+    "units": 218.139,
+    "sip_series": "SIP (live)",
+    "note": "Auto-added by update_sips.py on 2026-12-08. SIP due 2026-11-15, allotted 2026-11-16. Gross 10000, stamp duty 0.5."
+  },
+  {
+    "person": "Ashwin",
+    "scheme": "Motilal Oswal Nifty 50 Index Fund - Direct Plan Growth",
+    "type": "SIP",
+    "date": "2026-12-02",
+    "amount": 7499.62,
+    "nav": 22.4261,
+    "units": 334.415,
+    "sip_series": "SIP (live)",
+    "note": "Auto-added by update_sips.py on 2026-12-08. SIP due 2026-12-02, allotted 2026-12-02. Gross 7500, stamp duty 0.38."
+  },
+  {
+    "person": "Ashwin",
+    "scheme": "Mirae Asset Large and Midcap Fund - Direct Plan Growth",
+    "type": "SIP",
+    "date": "2026-11-30",
+    "amount": 9999.5,
+    "nav": 186.861,
+    "units": 53.513,
+    "sip_series": "SIP-2 (live)",
+    "note": "Auto-added by update_sips.py on 2026-12-08. SIP due 2026-11-28, allotted 2026-11-30. Gross 10000, stamp duty 0.5."
   }
 ]
