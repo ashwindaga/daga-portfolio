@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "person": "Daksh",
   "schemes": [
     {
@@ -8,7 +8,7 @@
       "units": 805.736,
       "current_value": 435548.65,
       "abs_return_pct": 38.861394251149164,
-      "xirr_pct": 11.721663437333472,
+      "xirr_pct": 11.710246190608666,
       "category": "Equity - Value",
       "amc": "ICICI Prudential",
       "status": "closed",
@@ -19,8 +19,8 @@
       "nav": 540.56,
       "nav_date": "2026-12-15",
       "benchmark": "Nifty 500",
-      "benchmark_value": 412033.56,
-      "benchmark_xirr_pct": 9.651549964655874
+      "benchmark_value": 411648.4,
+      "benchmark_xirr_pct": 9.607698077659048
     },
     {
       "scheme": "Kotak Midcap Fund - Growth (Regular Plan)",
@@ -28,7 +28,7 @@
       "units": 2784.218,
       "current_value": 397012.78,
       "abs_return_pct": 34.58733275646834,
-      "xirr_pct": 13.692560867903628,
+      "xirr_pct": 13.676129167411169,
       "category": "Equity - Midcap",
       "amc": "Kotak Mahindra",
       "status": "live",
@@ -39,8 +39,8 @@
       "nav": 142.594,
       "nav_date": "2026-12-15",
       "benchmark": "Nifty Midcap 150",
-      "benchmark_value": 401778.0,
-      "benchmark_xirr_pct": 14.251184550175383
+      "benchmark_value": 401796.4,
+      "benchmark_xirr_pct": 14.236246066262694
     },
     {
       "scheme": "Mirae Asset Large Cap Fund - Direct Plan Growth",
@@ -48,7 +48,7 @@
       "units": 2783.372,
       "current_value": 380690.14,
       "abs_return_pct": 26.903058486257653,
-      "xirr_pct": 10.648774219661512,
+      "xirr_pct": 10.636261095330484,
       "category": "Equity - Large Cap",
       "amc": "Mirae Asset",
       "status": "live",
@@ -59,16 +59,16 @@
       "nav": 136.773,
       "nav_date": "2026-12-15",
       "benchmark": "Nifty 50",
-      "benchmark_value": 368471.78,
-      "benchmark_xirr_pct": 9.17705252329586
+      "benchmark_value": 368031.25,
+      "benchmark_xirr_pct": 9.112409793574596
     },
     {
       "scheme": "SBI Focused Fund - Regular Plan Growth",
       "invested": 506318.79,
       "units": 2264.571,
-      "current_value": 924270.16,
-      "abs_return_pct": 82.54707868929772,
-      "xirr_pct": 14.94614883052635,
+      "current_value": 922135.35,
+      "abs_return_pct": 82.12544511729459,
+      "xirr_pct": 14.874579399002489,
       "category": "Equity - Focused",
       "amc": "SBI",
       "status": "closed",
@@ -76,11 +76,11 @@
       "sip_amount": null,
       "sip_day": null,
       "since": "2022-05-18",
-      "nav": 408.1436,
-      "nav_date": "2026-12-14",
+      "nav": 407.2009,
+      "nav_date": "2026-12-15",
       "benchmark": "Nifty 500",
-      "benchmark_value": 861637.78,
-      "benchmark_xirr_pct": 13.095227824302915
+      "benchmark_value": 860832.32,
+      "benchmark_xirr_pct": 13.061960609222753
     },
     {
       "scheme": "UTI Flexi Cap Fund - Direct Plan Growth",
@@ -88,7 +88,7 @@
       "units": 1410.467,
       "current_value": 524297.66,
       "abs_return_pct": 17.825590155912295,
-      "xirr_pct": 8.751545167980494,
+      "xirr_pct": 8.739165933700473,
       "category": "Equity - Flexi Cap",
       "amc": "UTI",
       "status": "live",
@@ -99,16 +99,16 @@
       "nav": 371.7192,
       "nav_date": "2026-12-15",
       "benchmark": "Nifty 500",
-      "benchmark_value": 530592.28,
-      "benchmark_xirr_pct": 9.395675720694188
+      "benchmark_value": 530096.28,
+      "benchmark_xirr_pct": 9.331961114627383
     },
     {
       "scheme": "UTI Nifty 50 Index Fund - Direct Plan Growth",
       "invested": 161991.9,
       "units": 978.192,
-      "current_value": 178692.2,
-      "abs_return_pct": 10.309342627625218,
-      "xirr_pct": 6.9114701492420565,
+      "current_value": 178478.56,
+      "abs_return_pct": 10.177459490258466,
+      "xirr_pct": 6.813240269841141,
       "category": "Equity - Index",
       "amc": "UTI",
       "status": "live",
@@ -116,14 +116,14 @@
       "sip_amount": 5000,
       "sip_day": 28,
       "since": "2022-09-23",
-      "nav": 182.676,
-      "nav_date": "2026-12-14"
+      "nav": 182.4576,
+      "nav_date": "2026-12-15"
     }
   ],
   "total_invested": 2021915.81,
-  "total_current_value": 2840511.5900000003,
-  "total_abs_return_pct": 40.48614566201944,
-  "total_xirr_pct": 12.703773825565298,
-  "total_benchmark_value": 2753205.6,
-  "total_benchmark_xirr_pct": 11.515127359432435
+  "total_current_value": 2838163.14,
+  "total_abs_return_pct": 40.36999591985979,
+  "total_xirr_pct": 12.65976131839966,
+  "total_benchmark_value": 2750883.21,
+  "total_benchmark_xirr_pct": 11.471757744468666
 }

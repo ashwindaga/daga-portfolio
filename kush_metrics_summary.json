@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "person": "Kush",
   "schemes": [
     {
@@ -8,7 +8,7 @@
       "units": 15.55,
       "current_value": 6506.43,
       "abs_return_pct": 30.13510675533777,
-      "xirr_pct": 10.965581352459175,
+      "xirr_pct": 10.953099939375232,
       "category": "Equity - Flexi Cap",
       "amc": "Canara Robeco",
       "status": "closed",
@@ -19,8 +19,8 @@
       "nav": 418.42,
       "nav_date": "2026-12-15",
       "benchmark": "Nifty 500",
-      "benchmark_value": 6076.45,
-      "benchmark_xirr_pct": 8.008760209784981
+      "benchmark_value": 6070.77,
+      "benchmark_xirr_pct": 7.959917695470509
     },
     {
       "scheme": "Canara Robeco Flexi Cap Fund - Regular Plan Growth",
@@ -28,7 +28,7 @@
       "units": 1013.815,
       "current_value": 372232.32,
       "abs_return_pct": 27.921282662071246,
-      "xirr_pct": 11.446796645071968,
+      "xirr_pct": 11.432853907662965,
       "category": "Equity - Flexi Cap",
       "amc": "Canara Robeco",
       "status": "live",
@@ -39,8 +39,8 @@
       "nav": 367.16,
       "nav_date": "2026-12-15",
       "benchmark": "Nifty 500",
-      "benchmark_value": 365302.51,
-      "benchmark_xirr_pct": 10.564138980274143
+      "benchmark_value": 364961.03,
+      "benchmark_xirr_pct": 10.507410981280724
     },
     {
       "scheme": "HDFC Children's Fund (Lock-In) - Regular Plan",
@@ -48,7 +48,7 @@
       "units": 2490.945,
       "current_value": 745074.03,
       "abs_return_pct": 112.88528908807005,
-      "xirr_pct": 13.257905353322446,
+      "xirr_pct": 13.251589007210127,
       "category": "Equity - Children's/Lock-in",
       "amc": "HDFC",
       "status": "closed",
@@ -59,8 +59,8 @@
       "nav": 299.113,
       "nav_date": "2026-12-15",
       "benchmark": "Nifty 50",
-      "benchmark_value": 731531.41,
-      "benchmark_xirr_pct": 12.918508344487284
+      "benchmark_value": 730656.82,
+      "benchmark_xirr_pct": 12.890268899939542
     },
     {
       "scheme": "ICICI Prudential Balanced Advantage Fund - Direct Plan Growth",
@@ -68,7 +68,7 @@
       "units": 4185.643,
       "current_value": 386669.7,
       "abs_return_pct": 93.3445172258613,
-      "xirr_pct": 12.372432367557717,
+      "xirr_pct": 12.36608173745557,
       "category": "Hybrid - Balanced Advantage",
       "amc": "ICICI Prudential",
       "status": "closed",
@@ -79,8 +79,8 @@
       "nav": 92.38,
       "nav_date": "2026-12-15",
       "benchmark": "Nifty 50",
-      "benchmark_value": 380116.46,
-      "benchmark_xirr_pct": 12.033104712333675
+      "benchmark_value": 379662.01,
+      "benchmark_xirr_pct": 12.003240649760194
     },
     {
       "scheme": "ICICI Prudential Multicap Fund - Direct Plan Growth",
@@ -88,7 +88,7 @@
       "units": 732.487,
       "current_value": 692544.48,
       "abs_return_pct": 35.799825285381914,
-      "xirr_pct": 12.912832278924027,
+      "xirr_pct": 12.898853143729905,
       "category": "Equity - Multicap",
       "amc": "ICICI Prudential",
       "status": "live",
@@ -99,8 +99,8 @@
       "nav": 945.47,
       "nav_date": "2026-12-15",
       "benchmark": "Nifty 500",
-      "benchmark_value": 648387.8,
-      "benchmark_xirr_pct": 10.14042833640987
+      "benchmark_value": 647781.69,
+      "benchmark_xirr_pct": 10.089959193016352
     },
     {
       "scheme": "ICICI Prudential Nifty 50 Index Fund - Direct Plan Growth",
@@ -108,7 +108,7 @@
       "units": 610.467,
       "current_value": 167409.28,
       "abs_return_pct": 19.584036344674377,
-      "xirr_pct": 9.453232315179747,
+      "xirr_pct": 9.440545715437434,
       "category": "Equity - Index",
       "amc": "ICICI Prudential",
       "status": "live",
@@ -125,7 +125,7 @@
       "units": 833.259,
       "current_value": 56896.59,
       "abs_return_pct": 9.421990330285736,
-      "xirr_pct": 4.040173837990214,
+      "xirr_pct": 4.0352181488855585,
       "category": "Equity - Index",
       "amc": "ICICI Prudential",
       "status": "closed",
@@ -136,16 +136,16 @@
       "nav": 68.282,
       "nav_date": "2026-12-15",
       "benchmark": "Nifty 50",
-      "benchmark_value": 58270.43,
-      "benchmark_xirr_pct": 5.1366457127021325
+      "benchmark_value": 58200.77,
+      "benchmark_xirr_pct": 5.07515133956279
     },
     {
       "scheme": "Parag Parikh Flexi Cap Fund - Direct Plan Growth",
       "invested": 542252.72,
       "units": 9567.505,
-      "current_value": 928165.67,
-      "abs_return_pct": 71.16846735227075,
-      "xirr_pct": 15.103489691531971,
+      "current_value": 923683.29,
+      "abs_return_pct": 70.34184540374461,
+      "xirr_pct": 14.947767718393425,
       "category": "Equity - Flexi Cap",
       "amc": "PPFAS",
       "status": "closed",
@@ -153,19 +153,19 @@
       "sip_amount": null,
       "sip_day": null,
       "since": "2021-05-11",
-      "nav": 97.0123,
-      "nav_date": "2026-12-14",
+      "nav": 96.5438,
+      "nav_date": "2026-12-15",
       "benchmark": "Nifty 500",
-      "benchmark_value": 842370.67,
-      "benchmark_xirr_pct": 12.241030066123425
+      "benchmark_value": 841583.22,
+      "benchmark_xirr_pct": 12.204521901407936
     },
     {
       "scheme": "SBI Contra Fund - Regular Plan Growth",
       "invested": 295985.2,
       "units": 941.9639999999999,
-      "current_value": 364705.95,
-      "abs_return_pct": 23.2176304761184,
-      "xirr_pct": 9.67058130352413,
+      "current_value": 363329.55,
+      "abs_return_pct": 22.752607224955835,
+      "xirr_pct": 9.482112911027105,
       "category": "Equity - Contra",
       "amc": "SBI",
       "status": "live",
@@ -173,17 +173,17 @@
       "sip_amount": 6000,
       "sip_day": 4,
       "since": "2022-06-01",
-      "nav": 387.1761,
-      "nav_date": "2026-12-14",
+      "nav": 385.7149,
+      "nav_date": "2026-12-15",
       "benchmark": "Nifty 500",
-      "benchmark_value": 370864.67,
-      "benchmark_xirr_pct": 10.454679894522691
+      "benchmark_value": 370517.99,
+      "benchmark_xirr_pct": 10.39815416312167
     }
   ],
   "total_invested": 2386166.52,
-  "total_current_value": 3720204.45,
-  "total_abs_return_pct": 55.90715982386678,
-  "total_xirr_pct": 12.974061422917055,
-  "total_benchmark_value": 3570329.68,
-  "total_benchmark_xirr_pct": 11.77096068002322
+  "total_current_value": 3714345.67,
+  "total_abs_return_pct": 55.66162876176806,
+  "total_xirr_pct": 12.918188663689003,
+  "total_benchmark_value": 3566843.58,
+  "total_benchmark_xirr_pct": 11.733500277642527
 }
